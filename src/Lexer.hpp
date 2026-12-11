@@ -49,7 +49,7 @@ class Lexer {
 
         /**
          * Scan input string and find all tokens.
-         * @return
+         * @return Vector of tokens.
          */
         std::vector<Token> scanTokens();
 };
